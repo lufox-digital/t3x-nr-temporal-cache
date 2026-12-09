@@ -12,6 +12,29 @@ git history, so they name the user-facing changes rather than every commit.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-09
+
+### Added
+
+- TYPO3 accepts the extension on PHP 8.6: `ext_emconf.php` allows PHP up to 8.6.99, and CI tests PHP 8.6 with TYPO3 13.4 and 14.3.
+
+### Changed
+
+- `ext_emconf.php` names Lufox as the author and Lufox Digital GmbH as the company, and `composer.json` names Lufox as the author; the repository, issue tracker and documentation links point to the renamed GitHub organisation `lufox-digital`.
+
+
+- References to reusable workflows, container images, Renovate presets and the GitHub API name the renamed organisation `lufox-digital`.
+
+- The backend icons use the Lufox blue `#2563EB` instead of the Netresearch teal `#2F99A4`. The module icon reads its accent from `--lx-icon-accent` instead of `--nr-icon-accent`; the legacy module icon and the extension icon are fixed blue Lufox tiles.
+
+- The DDEV landing page (`index.html`) and the documentation start page (`Documentation/index.html`) use the Lufox design: Lufox logo, palette, Manrope and IBM Plex fonts, Material Symbols Rounded icons and a footer with Impressum and Datenschutz.
+
+- File header comments in tests and fixtures name Lufox Digital GmbH, as the other files of this repository already do.
+
+- `Build/Scripts/verify-harness.sh` is re-synced with `verify-harness.sh` from agent-harness-skill v1.11.2. The CaptainHook check reads `composer.json` as JSON and counts a permitted `captainhook/hook-installer` unless `composer.lock` or the installed-package list lacks it, the platform comes from `PLATFORM`, then from the CI variables (`GITHUB_ACTIONS`, `GITLAB_CI`), then from the origin remote's host, then from the CI configuration in the repository, and is GitHub when none of these names one, and the shipped-checkpoint check finds the runner in GitLab `include: local` files and `.gitea/workflows` but not in comments.
+
+- `Build/Scripts/verify-harness.sh` is re-synced with the agent-harness skill's current `verify-harness.sh`. Level 3 now also reports a missing `.harness/checkpoints.yml` (a warning, or a failure when a CI job runs `run-shipped-checkpoints`) and counts an enabled `captainhook/hook-installer` plugin as git-hook auto-setup.
+
 ## [1.0.4] - 2026-11-01
 
 ### Changed
@@ -190,7 +213,8 @@ scoping strategies (global / per-page / per-content) and three timing strategies
 (dynamic / scheduler / hybrid), a backend module, CLI commands and a Reports module
 entry, for TYPO3 v12.4 and v13 on PHP 8.1-8.3.
 
-[Unreleased]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.4...main
+[Unreleased]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.1.0...main
+[1.1.0]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.0.4...v1.1.0
 [1.0.4]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.1...v1.0.2
