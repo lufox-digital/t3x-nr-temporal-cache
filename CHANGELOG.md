@@ -20,7 +20,7 @@ git history, so they name the user-facing changes rather than every commit.
 
 ### Changed
 
-- The extension names Lufox Digital GmbH as author and company in `ext_emconf.php` and `composer.json`, and the repository, issue tracker and documentation links point to the renamed GitHub organisation `lufox-digital`.
+- `ext_emconf.php` names Lufox as the author and Lufox Digital GmbH as the company, and `composer.json` names Lufox as the author; the repository, issue tracker and documentation links point to the renamed GitHub organisation `lufox-digital`.
 
 
 - References to reusable workflows, container images, Renovate presets and the GitHub API name the renamed organisation `lufox-digital`.
