@@ -12,7 +12,8 @@ All workflows are thin callers of shared reusables — logic, pinning, and harde
 | File | Calls | Purpose |
 |------|-------|---------|
 | `ci.yml` | `lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main` | Test matrix PHP 8.1–8.6 × TYPO3 ^12.4/^13.4/^14.3 (with excludes), functional tests on |
-| `checks.yml` | `lufox-digital/typo3-ci-workflows` + `lufox-digital/.github` reusables | security, betterleaks, zizmor, fuzz, license-check, CodeQL, scorecard, dependency-review, pr-quality + local gate job |
+| `checks.yml` | `lufox-digital/typo3-ci-workflows` + `lufox-digital/.github` reusables | security, betterleaks, zizmor, php-checks (Composer Audit, license check), CodeQL, scorecard, dependency-review + local gate job |
+| `pr-quality.yml` | `lufox-digital/.github/.github/workflows/pr-quality.yml@main` | Pull request size check and auto-approval |
 | `harness-verify.yml` | `lufox-digital/.github/.github/workflows/script-check.yml@main` | Agent-harness consistency (`Build/Scripts/verify-harness.sh`) |
 | `release.yml` | `lufox-digital/typo3-ci-workflows/.github/workflows/release-typo3-extension.yml@main` | Extension release |
 | `crowdin-translations.yml` | `lufox-digital/typo3-ci-workflows/.github/workflows/crowdin-translations.yml@main` | Signed pull request from Crowdin's `l10n_main` branch; does nothing without that branch |
