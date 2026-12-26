@@ -190,7 +190,8 @@ Extension configuration verification
 Harmonization configuration verification
     Runs only when harmonization is enabled.
     At least one time slot must be configured, every slot must match the ``H:MM`` or ``HH:MM`` pattern, and the
-    tolerance must be greater than ``0`` and at most ``86400`` seconds.
+    tolerance must be at least ``0`` and at most ``86400`` seconds.
+    A tolerance of ``0`` is reported as ``ROUNDING OFF``, not as an error.
     The auto-round setting is reported but never fails the check.
 
 Database schema verification
