@@ -337,8 +337,8 @@ share one cache flush.
       ``0`` does not mean "no limit".
       With a tolerance of ``0`` only a timestamp that already sits exactly on a
       slot passes the check, so harmonization changes nothing at all.
-      :bash:`temporalcache:verify` reports ``0`` as ``ROUNDING OFF`` and treats a
-      tolerance outside 0-86400 as invalid.
+      While harmonization is enabled, :bash:`temporalcache:verify` reports ``0`` as
+      ``ROUNDING OFF`` and treats a tolerance outside 0-86400 as invalid.
 
    **Example behaviour** (slots ``00:00,12:00``, tolerance ``3600``):
 
