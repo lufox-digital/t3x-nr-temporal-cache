@@ -12,6 +12,13 @@ git history, so they name the user-facing changes rather than every commit.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-29
+
+### Fixed
+
+- The extension configuration shows the whole description of `harmonization.tolerance`, including that 0 disables harmonization. TYPO3 cut it at the semicolon.
+- The manual no longer says that this description reads "0 = no limit" and that `temporalcache:verify` rejects a tolerance of 0. The command accepts 0 and reports it as `ROUNDING OFF`.
+
 ## [1.1.0] - 2026-12-09
 
 ### Added
@@ -213,7 +220,8 @@ scoping strategies (global / per-page / per-content) and three timing strategies
 (dynamic / scheduler / hybrid), a backend module, CLI commands and a Reports module
 entry, for TYPO3 v12.4 and v13 on PHP 8.1-8.3.
 
-[Unreleased]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.1.0...main
+[Unreleased]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.1.1...main
+[1.1.1]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/lufox-digital/t3x-nr-temporal-cache/compare/v1.0.4...v1.1.0
 [1.0.4]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/netresearch/t3x-nr-temporal-cache/compare/v1.0.2...v1.0.3

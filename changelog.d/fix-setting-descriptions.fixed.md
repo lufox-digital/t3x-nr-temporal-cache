@@ -1,2 +1,0 @@
-- The extension configuration shows the whole description of `harmonization.tolerance`, including that 0 disables harmonization. TYPO3 cut it at the semicolon.
-- The manual no longer says that this description reads "0 = no limit" and that `temporalcache:verify` rejects a tolerance of 0. The command accepts 0 and reports it as `ROUNDING OFF`.
