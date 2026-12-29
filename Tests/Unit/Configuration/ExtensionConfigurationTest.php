@@ -387,7 +387,7 @@ final class ExtensionConfigurationTest extends UnitTestCase
 
         $subject = new ExtensionConfiguration($this->typo3ExtensionConfiguration);
 
-        self::assertSame($expected, $subject->$method());
+        self::assertSame($expected, $subject->{$method}());
     }
 
     public static function convenienceMethodDataProvider(): array
