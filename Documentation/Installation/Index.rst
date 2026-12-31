@@ -308,10 +308,13 @@ To log the extension's own messages into a separate file:
    $GLOBALS['TYPO3_CONF_VARS']['LOG']['Netresearch']['TemporalCache']['writerConfiguration'] = [
        \TYPO3\CMS\Core\Log\LogLevel::DEBUG => [
            \TYPO3\CMS\Core\Log\Writer\FileWriter::class => [
-               'logFile' => 'typo3temp/var/log/temporal_cache.log',
+               'logFileInfix' => 'temporal_cache',
            ],
        ],
    ];
+
+TYPO3 writes the file to its log directory, ``var/log/`` in a Composer project:
+``typo3_temporal_cache_<hash>.log``.
 
 Workspace and language
 ----------------------
