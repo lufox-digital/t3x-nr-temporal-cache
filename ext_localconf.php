@@ -9,7 +9,7 @@ declare(strict_types=1);
 
 use Netresearch\TemporalCache\Task\TemporalCacheSchedulerTask;
 
-defined('TYPO3') || exit;
+defined('TYPO3') || exit();
 
 // Icon registration moved to Configuration/Icons.php (TYPO3 13 LTS standard)
 
